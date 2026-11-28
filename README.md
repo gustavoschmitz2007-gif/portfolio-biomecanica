@@ -8,6 +8,7 @@ O site é uma página única (`index.html`), feita para publicar com o GitHub Pa
 
 1. Introdução e análise qualitativa do movimento (teoria e prática do agachamento livre, com vídeos da execução errada e corrigida)
 2. Cinética e análise de torque (teoria e prática com elevação lateral e agachamento)
+3. Análise de marcha e pisada (fases da marcha, impressão plantar, alinhamento dos calcanhares e teste de Trendelenburg)
 
 ## Organização
 
